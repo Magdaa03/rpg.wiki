@@ -4,7 +4,7 @@
 Monster Hunter RPG è un gioco di ruolo a turni realizzato in Java con interfaccia grafica JavaFX. L’eroe affronta in sequenza Goblin, Orco e Drago. Il giocatore può scegliere tra un attacco rapido, che colpisce sempre, e un attacco potente, che ha il 70% di probabilità di colpire.
 
 Il gioco comprende combattimento, progressione del rank e salvataggio e caricamento della partita in formato JSON. Le regole di combattimento e la gestione dei dati sono organizzate separatamente dalla visualizzazione JavaFX, così da rendere più semplice aggiungere nuove funzionalità e altre interfacce in futuro.
-Funzionalità implementate
+## Funzionalità implementate
 - L’eroe inizia la partita con 30 punti vita e rank 1.
 - I mostri vengono affrontati in sequenza:
   - Goblin: 12 punti vita;
