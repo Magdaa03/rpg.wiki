@@ -22,21 +22,21 @@ Il gioco comprende combattimento, progressione del rank e salvataggio e caricame
 Attualmente il rank non modifica i punti vita o i danni: rappresenta una progressione visibile, che potrà essere collegata a bonus o abilità in una versione futura.
 ## Organizzazione e responsabilità delle classi
 Tutte le classi Java appartengono al package principale it.unicam.cs.mpgc.rpg125861.
-controller
+### controller
 - GameController riceve le azioni richieste dall’interfaccia, coordina attacchi e avanzamento del rank e rende disponibili i dati necessari all’aggiornamento della schermata. Prepara inoltre i dati da salvare.
 - GameFactory crea una nuova partita con l’eroe, i mostri e i servizi necessari. In fase di caricamento ricostruisce la partita a partire dai dati salvati.
-entity
+### entity
 - Hero rappresenta l’eroe e conserva il suo nome, i punti vita, il rank e il progresso verso il rank successivo.
 - Monster rappresenta un mostro e conserva nome, punti vita e danno d’attacco.
-service
+### service
 - GameService coordina lo stato e la progressione della partita, inclusi il mostro corrente, il passaggio al successivo e la registrazione delle sconfitte.
 - CombatService applica le regole degli attacchi dell’eroe e dei contrattacchi dei mostri.
 - RankProgressionService applica le regole di avanzamento del rank. La soglia predefinita è di tre mostri sconfitti; la classe permette di fornire una soglia diversa.
-persistence
+### persistence
 - GameRepository definisce le operazioni per salvare e caricare una partita, senza vincolare il resto dell’applicazione a uno specifico formato.
 - GameSaveData raccoglie i dati necessari a riprendere una partita, inclusi nome e punti vita dell’eroe, rank e progresso, indice del mostro corrente e punti vita dei mostri.
 - JsonGameRepository implementa GameRepository leggendo e scrivendo i dati in un file JSON.
-view
+### view
 - GameView organizza l’interfaccia grafica e collega i controlli alle azioni del gioco.
 - GameArenaView mostra l’arena di combattimento e coordina la visualizzazione dei personaggi.
 - HeroView mostra l’immagine dell’eroe.
